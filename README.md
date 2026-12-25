@@ -1,45 +1,35 @@
-# Portfólio - Evilis Glenio 👨‍💻
-Landing Page moderna e responsiva criada com Angular e Tailwind CSS para apresentar meus projetos como desenvolvedor fullstack, com foco em backend (.NET) e frontend moderno (Angular, React).
+# Site do Evilis Glenio
 
+[![Next.js](https://img.shields.io/badge/Next.js-16-15161B)](https://nextjs.org) [![TypeScript](https://img.shields.io/badge/TypeScript-5-3B5954)](https://www.typescriptlang.org)
 
-## 🚀 Tecnologias Utilizadas
-Angular (Framework Frontend)
+Meu portfólio, no ar em **[evilis-glenio-app.vercel.app](https://evilis-glenio-app.vercel.app)**.
 
-Tailwind CSS (Estilização moderna e responsiva)
+![Abertura do site: uma mesa de trabalho à noite, de frente para o Morro do Careca, em Natal](src/app/opengraph-image.png)
 
-TypeScript
+A página começa de noite, na minha mesa, e termina com o sol nascendo no mesmo mar. No meio estão os meus trabalhos, como uma mudança entra no código, o que eu uso e a minha trajetória.
 
-HTML5
+## Como rodar
 
-CSS3
+```bash
+npm install
+npm run dev
+```
 
-Animações com IntersectionObserver
+O site abre em `http://localhost:3000`. Para mostrar os botões de e-mail, copie `.env.example` para `.env.local` e preencha `CONTATO_EMAIL`.
 
+## Por dentro do código
 
-## 📚 Estrutura da Página
-Hero Section: Apresentação com fundo gradiente moderno.
+| Pasta                   | O que tem                                                |
+| ----------------------- | -------------------------------------------------------- |
+| `src/conteudo`          | Os textos: trabalhos, processo, tecnologias e trajetória |
+| `src/componentes`       | Uma seção da página por arquivo                          |
+| `src/componentes/cenas` | As ilustrações, em SVG                                   |
+| `src/app/globals.css`   | O visual da página                                       |
+| `src/app/cenas.css`     | O movimento das ilustrações                              |
 
-Sobre Mim: Sessão animada com resumo da minha trajetória e skills.
+- As animações são só CSS e param para quem prefere menos movimento.
+- A página é estática. O único JavaScript escrito para ela é o botão "Ver mais dois trabalhos".
 
-Projetos: Cards interativos com imagem, tecnologias utilizadas e link para ver mais.
+## Licença
 
-## 💼 Projetos Destacados
-Nascente Financeiro: App fullstack para controle financeiro pessoal.
-
-InfoPill: Plataforma de consulta rápida sobre medicamentos.
-
-Vivenda Natureza: E-commerce de produtos naturais com integração Stripe.
-
-## ✨ Funcionalidades
-Totalmente responsivo (desktop e mobile)
-
-Animações suaves ao rolar a página
-
-Cards uniformes e elegantes para cada projeto
-
-Dark Mode por padrão
-
-
-## 📝 Licença
-Este projeto está sob a licença MIT.
-Sinta-se livre para usar como base para seu próprio portfólio!
+MIT. Pode usar como base para o seu.

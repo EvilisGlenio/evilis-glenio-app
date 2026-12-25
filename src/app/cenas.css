@@ -1,0 +1,505 @@
+/* Movimento das cenas desenhadas (src/componentes/cenas). */
+svg .serif {
+  font-family: var(--fraunces), Georgia, serif;
+}
+svg .sans {
+  font-family: var(--geist), sans-serif;
+}
+svg .mono {
+  font-family: var(--geist-mono), monospace;
+}
+.jangada {
+  animation: boia 5.5s ease-in-out infinite;
+  transform-origin: 516px 670px;
+}
+@keyframes boia {
+  0%,
+  100% {
+    transform: translateY(-2px) rotate(-1.8deg);
+  }
+  50% {
+    transform: translateY(4px) rotate(2.2deg);
+  }
+}
+.rumo {
+  animation: rumo 80s linear -16s infinite;
+}
+@keyframes rumo {
+  from {
+    transform: translateX(190px);
+  }
+  to {
+    transform: translateX(-760px);
+  }
+}
+.fumo {
+  animation: fumo 5s ease-out infinite;
+  transform-origin: 1136px 540px;
+}
+.fumo.f2,
+.vapor.f2 {
+  animation-delay: -1.7s;
+}
+.fumo.f3,
+.vapor.f3 {
+  animation-delay: -3.3s;
+}
+@keyframes fumo {
+  0% {
+    transform: translateY(8px) scale(0.8, 0.35);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.95;
+  }
+  65% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translate(5px, -26px) scale(1.35, 1.1);
+    opacity: 0;
+  }
+}
+.onda {
+  animation: onda 9s linear infinite;
+}
+.o1 {
+  --v: 120px;
+  animation-duration: 11s;
+}
+.o2 {
+  --v: 180px;
+  animation-duration: 12s;
+}
+.o3 {
+  --v: 260px;
+  animation-duration: 13s;
+}
+@keyframes onda {
+  to {
+    transform: translateX(var(--v));
+  }
+}
+.brilho {
+  animation: brilho 7s ease-in-out infinite;
+}
+.b1 {
+  animation-delay: -2.3s;
+}
+.b2 {
+  animation-delay: -4.6s;
+}
+@keyframes brilho {
+  0%,
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(22px);
+    opacity: 0.25;
+  }
+}
+.ts,
+.cmd,
+.pts,
+.res,
+.cur {
+  animation: 14s linear infinite;
+}
+.ta {
+  animation-name: tela;
+}
+.tb {
+  opacity: 0;
+  animation-name: tela;
+}
+.tb,
+.tb * {
+  animation-delay: -7s;
+}
+@keyframes tela {
+  0%,
+  48.9% {
+    opacity: 1;
+  }
+  49%,
+  100% {
+    opacity: 0;
+  }
+}
+.ca {
+  animation-name: ca;
+}
+@keyframes ca {
+  0%,
+  4% {
+    clip-path: inset(-4px 100% -4px 0);
+    animation-timing-function: steps(16);
+  }
+  15%,
+  100% {
+    clip-path: inset(-4px 0 -4px 0);
+  }
+}
+.cb {
+  animation-name: cb;
+}
+@keyframes cb {
+  0%,
+  4% {
+    clip-path: inset(-4px 100% -4px 0);
+    animation-timing-function: steps(14);
+  }
+  14%,
+  100% {
+    clip-path: inset(-4px 0 -4px 0);
+  }
+}
+.pts {
+  animation-name: pts;
+}
+@keyframes pts {
+  0%,
+  18% {
+    clip-path: inset(-6px 100% -6px -6px);
+    animation-timing-function: steps(20);
+  }
+  29%,
+  100% {
+    clip-path: inset(-6px -6px -6px -6px);
+  }
+}
+.res {
+  animation-name: res;
+}
+@keyframes res {
+  0%,
+  30.9% {
+    opacity: 0;
+  }
+  31%,
+  100% {
+    opacity: 1;
+  }
+}
+.ua {
+  animation-name: ua;
+}
+@keyframes ua {
+  0%,
+  4% {
+    transform: translate(25.2px, -101px);
+    opacity: 1;
+    animation-timing-function: steps(16);
+  }
+  15% {
+    transform: translate(226.8px, -101px);
+    opacity: 1;
+  }
+  17.9% {
+    transform: translate(226.8px, -101px);
+    opacity: 1;
+  }
+  18%,
+  32.9% {
+    transform: none;
+    opacity: 0;
+  }
+  33%,
+  36% {
+    transform: none;
+    opacity: 1;
+  }
+  36.1%,
+  39% {
+    opacity: 0;
+  }
+  39.1%,
+  42% {
+    opacity: 1;
+  }
+  42.1%,
+  45% {
+    opacity: 0;
+  }
+  45.1%,
+  100% {
+    opacity: 1;
+  }
+}
+.ub {
+  animation-name: ub;
+}
+@keyframes ub {
+  0%,
+  4% {
+    transform: translate(25.2px, -101px);
+    opacity: 1;
+    animation-timing-function: steps(14);
+  }
+  14% {
+    transform: translate(201.6px, -101px);
+    opacity: 1;
+  }
+  17.9% {
+    transform: translate(201.6px, -101px);
+    opacity: 1;
+  }
+  18%,
+  32.9% {
+    transform: none;
+    opacity: 0;
+  }
+  33%,
+  36% {
+    transform: none;
+    opacity: 1;
+  }
+  36.1%,
+  39% {
+    opacity: 0;
+  }
+  39.1%,
+  42% {
+    opacity: 1;
+  }
+  42.1%,
+  45% {
+    opacity: 0;
+  }
+  45.1%,
+  100% {
+    opacity: 1;
+  }
+}
+.voa {
+  offset-path: path("M150 190C190 60 330 20 402 178");
+  offset-rotate: 0deg;
+  offset-distance: var(--d);
+  animation: voa 10.5s linear infinite;
+}
+@keyframes voa {
+  0% {
+    offset-distance: 0%;
+    transform: rotate(-24deg) scale(0.55);
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  50% {
+    transform: rotate(8deg) scale(1);
+  }
+  92% {
+    opacity: 1;
+  }
+  100% {
+    offset-distance: 100%;
+    transform: rotate(26deg) scale(0.7);
+    opacity: 0;
+  }
+}
+.bandeira {
+  transform-box: fill-box;
+  transform-origin: 0 50%;
+  animation: bandeira 3.4s ease-in-out infinite;
+}
+@keyframes bandeira {
+  0%,
+  100% {
+    transform: skewY(-4deg);
+  }
+  50% {
+    transform: skewY(5deg);
+  }
+}
+.gira {
+  transform-origin: 300px 192px;
+  animation: gira 24s infinite;
+}
+@keyframes gira {
+  0%,
+  6% {
+    transform: rotate(0);
+  }
+  8.33%,
+  14.3% {
+    transform: rotate(30deg);
+  }
+  16.66%,
+  22.6% {
+    transform: rotate(60deg);
+  }
+  25%,
+  31% {
+    transform: rotate(90deg);
+  }
+  33.33%,
+  39.3% {
+    transform: rotate(120deg);
+  }
+  41.66%,
+  47.6% {
+    transform: rotate(150deg);
+  }
+  50%,
+  56% {
+    transform: rotate(180deg);
+  }
+  58.33%,
+  64.3% {
+    transform: rotate(210deg);
+  }
+  66.66%,
+  72.6% {
+    transform: rotate(240deg);
+  }
+  75%,
+  81% {
+    transform: rotate(270deg);
+  }
+  83.33%,
+  89.3% {
+    transform: rotate(300deg);
+  }
+  91.66%,
+  97.6% {
+    transform: rotate(330deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.flutua {
+  animation: flutua 3.6s ease-in-out infinite;
+}
+@keyframes flutua {
+  0%,
+  100% {
+    transform: translateY(-4px);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
+.pula {
+  animation: pula 2.8s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+@keyframes pula {
+  0%,
+  100% {
+    transform: translateY(8px) rotate(2deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(-3deg);
+  }
+}
+.pisca {
+  animation: pisca 5s ease-in-out infinite;
+}
+@keyframes pisca {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+.anda {
+  offset-path: path("M12 30C70 30 150 100 212 100H412C396 152 228 152 212 100H612C690 100 750 30 812 30H1000");
+  offset-rotate: 0deg;
+  offset-distance: 100%;
+  opacity: 0;
+  animation: anda 14s linear infinite;
+}
+@keyframes anda {
+  0% {
+    offset-distance: 0%;
+    opacity: 0;
+  }
+  3% {
+    offset-distance: 0%;
+    opacity: 1;
+  }
+  88% {
+    offset-distance: 100%;
+    opacity: 1;
+  }
+  91%,
+  100% {
+    offset-distance: 100%;
+    opacity: 0;
+  }
+}
+@keyframes desce {
+  0% {
+    top: 8px;
+    opacity: 1;
+  }
+  19.9% {
+    top: 100%;
+    opacity: 1;
+  }
+  20%,
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+.vapor {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: vapor 5s ease-out infinite;
+}
+@keyframes vapor {
+  0% {
+    transform: translateY(8px) scale(0.8, 0.35);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.6;
+  }
+  65% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate(4px, -14px) scale(1.3, 1.1);
+    opacity: 0;
+  }
+}
+.clarao {
+  animation: clarao 8s ease-in-out infinite;
+}
+@keyframes clarao {
+  0%,
+  100% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@media (max-width: 760px) {
+  .rumo {
+    animation: rumocel 34s linear -14s infinite;
+  }
+}
+@keyframes rumocel {
+  from {
+    transform: translateX(170px);
+  }
+  to {
+    transform: translateX(-90px);
+  }
+}
+/* Quem prefere menos movimento vê tudo parado, já no estado final. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
