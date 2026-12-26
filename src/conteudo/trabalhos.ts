@@ -26,7 +26,8 @@ export const emDestaque: Trabalho[] = [
     nome: "Fenda",
     Cena: Lojinhas,
     sistema: "Um SaaS de gestão para pequenos comércios, em fase de MVP. A primeira loja piloto é de Natal.",
-    minhaParte: "Crio com sócios e cuido do backend. Cada loja entra na sua conta e só vê os próprios dados.",
+    minhaParte:
+      "Crio com sócios, na Fenda Software, e cuido do backend. Cada loja entra na sua conta e só vê os próprios dados.",
     tecnologias: "NestJS, PostgreSQL",
   },
 ];
@@ -45,7 +46,7 @@ export const outros: Trabalho[] = [
     nome: "Carteira digital para alunos",
     Cena: JogoCarteira,
     sistema:
-      "Numa edtech de jogos educativos, o progresso do aluno vira um token em blockchain, sem ele lidar com senha nem chave.",
+      "Na residência do iRede, é a carteira de um projeto de jogos educativos. O progresso do aluno vira um token em blockchain, sem ele lidar com senha nem chave.",
     minhaParte: "Faço o backend da carteira.",
     tecnologias: "NestJS, viem, Polygon em rede de testes",
   },

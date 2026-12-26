@@ -9,8 +9,8 @@ export function Sobre() {
           time da NumbersTech, uma plataforma para escritórios de contabilidade, em piloto com clientes do grupo.
         </p>
         <p>
-          Em paralelo, faço o backend de dois projetos menores: a carteira digital de uma edtech e a Fenda, um SaaS que
-          estou criando com sócios.
+          Em paralelo, faço o backend de dois projetos menores: uma carteira digital para alunos, na residência do
+          iRede, e a Fenda, um SaaS que estou criando com sócios.
         </p>
         <p>Uso agentes de IA todo dia, sempre com revisão de código e teste antes de a mudança entrar.</p>
       </div>
