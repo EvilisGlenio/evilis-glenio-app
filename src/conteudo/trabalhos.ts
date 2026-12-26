@@ -1,8 +1,12 @@
 import type { ComponentType } from "react";
+import { Canteiro } from "@/componentes/cenas/Canteiro";
+import { CofreDeChaves } from "@/componentes/cenas/CofreDeChaves";
 import { JogoCarteira } from "@/componentes/cenas/JogoCarteira";
 import { Lojinhas } from "@/componentes/cenas/Lojinhas";
 import { Mensalidade } from "@/componentes/cenas/Mensalidade";
 import { NotasFiscais } from "@/componentes/cenas/NotasFiscais";
+import { PredioDeNoite } from "@/componentes/cenas/PredioDeNoite";
+import { Varal } from "@/componentes/cenas/Varal";
 
 export type Trabalho = {
   nome: string;
@@ -30,6 +34,23 @@ export const emDestaque: Trabalho[] = [
       "Crio com sócios, na Fenda Software, e cuido do backend. Cada loja entra na sua conta e só vê os próprios dados.",
     tecnologias: "NestJS, PostgreSQL",
   },
+  {
+    nome: "Contratos e inadimplência",
+    Cena: Varal,
+    sistema:
+      "Também na NumbersTech, guarda os contratos de um escritório de contabilidade com os clientes, gera as cobranças do mês e mostra quem está em atraso.",
+    minhaParte:
+      "Fiz a API e quase todas as telas. Os contratos também vão para o Omie, o sistema financeiro do escritório.",
+    tecnologias: "NestJS, PostgreSQL, Redis, Next.js",
+  },
+  {
+    nome: "Painel de horas",
+    Cena: PredioDeNoite,
+    sistema:
+      "No portal interno da Montenegro, junta o ponto, a folha e as tarefas de cada equipe. RH e gerência veem horas extras, ausências e banco de horas num lugar só.",
+    minhaParte: "Fiz os cálculos, a API e as telas. Cada pessoa só vê as equipes que tem permissão para ver.",
+    tecnologias: "NestJS, Next.js, Tailwind CSS",
+  },
 ];
 
 export const outros: Trabalho[] = [
@@ -49,6 +70,22 @@ export const outros: Trabalho[] = [
       "Na residência do iRede, é a carteira de um projeto de jogos educativos. O progresso do aluno vira um token em blockchain, sem ele lidar com senha nem chave.",
     minhaParte: "Faço o backend da carteira.",
     tecnologias: "NestJS, viem, Polygon em rede de testes",
+  },
+  {
+    nome: "Certificados digitais",
+    Cena: CofreDeChaves,
+    sistema:
+      "Na NumbersTech, guarda os certificados das empresas que o escritório atende, mostra os que estão para vencer e registra quem baixou cada um.",
+    minhaParte: "Construí com o time: a primeira versão do controle, parte da API e a maioria das telas.",
+    tecnologias: "NestJS, PostgreSQL, Next.js",
+  },
+  {
+    nome: "Painel de acessos",
+    Cena: Canteiro,
+    sistema:
+      "Mostra quem usa a NumbersTech, em que horários e em quais aplicações, e guarda o histórico do que foi feito.",
+    minhaParte: "Fiz quase todas as telas e a maior parte da API.",
+    tecnologias: "NestJS, PostgreSQL, Next.js",
   },
 ];
 

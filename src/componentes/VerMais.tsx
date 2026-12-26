@@ -18,7 +18,7 @@ export function VerMais({ children }: { children: React.ReactNode }) {
         aria-controls="mais"
         onClick={() => setAberto(!aberto)}
       >
-        {aberto ? "Mostrar menos" : "Ver mais dois trabalhos"}
+        {aberto ? "Mostrar menos" : "Ver mais quatro trabalhos"}
       </button>
     </>
   );

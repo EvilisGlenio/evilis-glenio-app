@@ -481,6 +481,108 @@ svg .mono {
     opacity: 1;
   }
 }
+.balanca {
+  animation: balanca 4.6s ease-in-out infinite;
+}
+.balanca.forte {
+  animation: balancaforte 2.4s ease-in-out infinite;
+}
+@keyframes balanca {
+  0%,
+  100% {
+    transform: rotate(-2.5deg);
+  }
+  50% {
+    transform: rotate(3.5deg);
+  }
+}
+@keyframes balancaforte {
+  0%,
+  100% {
+    transform: rotate(-13deg);
+  }
+  50% {
+    transform: rotate(13deg);
+  }
+}
+.ponteiro {
+  transform-origin: 295px 150px;
+  transform: rotate(60deg);
+  animation: ponteiro 6s linear infinite;
+}
+.ponteiro.hora {
+  transform: rotate(215deg);
+  animation-duration: 72s;
+}
+@keyframes ponteiro {
+  to {
+    transform: rotate(420deg);
+  }
+}
+.ponteiro.hora {
+  animation-name: ponteirohora;
+}
+@keyframes ponteirohora {
+  to {
+    transform: rotate(575deg);
+  }
+}
+.apaga {
+  animation: apaga 14s linear infinite;
+}
+@keyframes apaga {
+  0%,
+  30% {
+    opacity: 1;
+  }
+  32%,
+  92% {
+    opacity: 0;
+  }
+  94%,
+  100% {
+    opacity: 1;
+  }
+}
+.volante {
+  animation: volante 9s ease-in-out infinite;
+}
+@keyframes volante {
+  0%,
+  30% {
+    transform: rotate(0);
+  }
+  50%,
+  80% {
+    transform: rotate(120deg);
+  }
+  100% {
+    transform: rotate(0);
+  }
+}
+.haste {
+  transform-origin: 0 3px;
+  animation: balanca 4.2s ease-in-out infinite;
+}
+.abelha {
+  offset-rotate: 0deg;
+  offset-distance: 0%;
+  animation: abelha 12s ease-in-out infinite;
+}
+.abelha.um {
+  offset-path: path("M214 142C250 90 330 110 352 160S420 210 398 150 270 200 214 142");
+}
+.abelha.dois {
+  offset-path: path("M420 214C480 170 540 220 486 262S350 250 366 212 380 240 420 214");
+}
+.abelha.tres {
+  offset-path: path("M170 262C110 220 90 170 150 176S260 220 236 262 200 290 170 262");
+}
+@keyframes abelha {
+  to {
+    offset-distance: 100%;
+  }
+}
 @media (max-width: 760px) {
   .rumo {
     animation: rumocel 34s linear -14s infinite;

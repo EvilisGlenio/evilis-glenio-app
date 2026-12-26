@@ -28,7 +28,7 @@ O site abre em `http://localhost:3000`. Para mostrar os botões de e-mail, copie
 | `src/app/cenas.css`     | O movimento das ilustrações                              |
 
 - As animações são só CSS e param para quem prefere menos movimento.
-- A página é estática. O único JavaScript escrito para ela é o botão "Ver mais dois trabalhos".
+- A página é estática. O único JavaScript escrito para ela é o botão "Ver mais quatro trabalhos".
 
 ## Licença
 
